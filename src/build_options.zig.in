@@ -1,0 +1,4 @@
+pub const version = "@version@";
+/// WayStep's data and global defaults directories.
+pub const pkgdatadir = "@pkgdatadir@";
+pub const pkgconfdir = "@pkgconfdir@";

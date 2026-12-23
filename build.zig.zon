@@ -1,0 +1,22 @@
+.{
+    .name = .waystep_mixer,
+    .version = "0.1.0",
+    .fingerprint = 0x1c0ea5b4baeed755,
+    .minimum_zig_version = "0.17.1",
+    .dependencies = .{
+        // wstk, the WayStep Toolkit. To build against a local checkout,
+        // run zig build --fork=../wstk.
+        .wstk = .{
+            .url = "git+https://github.com/iainh/wstk?ref=v0.7.0#6e38d91aaad217c1151a4716ae5eb040feb0fbc5",
+            .hash = "wstk-0.7.0--GnrrZ6hGACgzHZMvJxpxhH6tQHmUuTJ43N2Ym8nhWxf",
+        },
+    },
+    .paths = .{
+        "build.zig",
+        "build.zig.zon",
+        "src",
+        "data",
+        "COPYING",
+        "README.md",
+    },
+}

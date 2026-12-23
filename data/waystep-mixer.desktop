@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=WayStep Sound Mixer
+GenericName=Volume Control
+Comment=Set the volume of each program, output and input
+Exec=waystep-mixer
+Icon=waystep-mixer
+Categories=AudioVideo;Audio;Mixer;Settings;
+Keywords=volume;sound;audio;speaker;microphone;headphones;pipewire;pulseaudio;
